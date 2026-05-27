@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "8001:8000"
+    environment:
+      - OBSIDIAN_VAULT_PATH=/vault
+    volumes:
+      - C:\Users\User\Documents\ObsidianVault:/vault
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: ../Dockerfile
+    ports:
+      - "3001:80"
+    depends_on:
+      - backend

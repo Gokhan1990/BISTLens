@@ -1,0 +1,7 @@
+{"ts":"2026-05-27T07:54:58.791Z","cmd":"goto","args":"http://localhost:3001","origin":"http://localhost:3001/","durationMs":119,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-05-27T07:55:02.053Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3001/","durationMs":73,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-05-27T08:01:11.468Z","cmd":"goto","args":"http://localhost:3001","origin":"http://localhost:3001/","durationMs":26,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-05-27T08:01:14.697Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3001/","durationMs":34,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-05-27T08:02:05.530Z","cmd":"goto","args":"http://localhost:3001/?cachebust=1","origin":"http://localhost:3001/?cachebust=1","durationMs":160,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-05-27T08:02:08.719Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3001/?cachebust=1","durationMs":19,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-05-27T08:02:49.738Z","cmd":"text","args":"","origin":"http://localhost:3001/?cachebust=1","durationMs":4,"status":"ok","hasCookies":false,"mode":"launched"}
